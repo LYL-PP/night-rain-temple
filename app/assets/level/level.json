@@ -1,0 +1,1194 @@
+{
+ "lights": [
+  {
+   "pos": [
+    -3.497,
+    -9.005,
+    1.44
+   ],
+   "kind": "stone_lantern",
+   "color": [
+    1.0,
+    0.62,
+    0.3
+   ],
+   "intensity": 4.0,
+   "range": 7.0
+  },
+  {
+   "pos": [
+    3.507,
+    -9.026,
+    1.44
+   ],
+   "kind": "stone_lantern",
+   "color": [
+    1.0,
+    0.62,
+    0.3
+   ],
+   "intensity": 4.0,
+   "range": 7.0
+  },
+  {
+   "pos": [
+    -3.473,
+    2.977,
+    1.44
+   ],
+   "kind": "stone_lantern",
+   "color": [
+    1.0,
+    0.62,
+    0.3
+   ],
+   "intensity": 4.0,
+   "range": 7.0
+  },
+  {
+   "pos": [
+    3.479,
+    3.026,
+    1.44
+   ],
+   "kind": "stone_lantern",
+   "color": [
+    1.0,
+    0.62,
+    0.3
+   ],
+   "intensity": 4.0,
+   "range": 7.0
+  },
+  {
+   "pos": [
+    -8.9,
+    3.602,
+    1.44
+   ],
+   "kind": "stone_lantern",
+   "color": [
+    1.0,
+    0.62,
+    0.3
+   ],
+   "intensity": 4.0,
+   "range": 7.0
+  },
+  {
+   "pos": [
+    -4.5,
+    6.5,
+    1.16
+   ],
+   "kind": "brazier",
+   "color": [
+    1.0,
+    0.5,
+    0.2
+   ],
+   "intensity": 16.0,
+   "range": 12.0
+  },
+  {
+   "pos": [
+    4.5,
+    6.5,
+    1.16
+   ],
+   "kind": "brazier",
+   "color": [
+    1.0,
+    0.5,
+    0.2
+   ],
+   "intensity": 16.0,
+   "range": 12.0
+  },
+  {
+   "pos": [
+    -6.8,
+    11.28,
+    4.31
+   ],
+   "kind": "hanging",
+   "color": [
+    1.0,
+    0.66,
+    0.36
+   ],
+   "intensity": 5.0,
+   "range": 8.0
+  },
+  {
+   "pos": [
+    -3.4,
+    11.28,
+    4.31
+   ],
+   "kind": "hanging",
+   "color": [
+    1.0,
+    0.66,
+    0.36
+   ],
+   "intensity": 5.0,
+   "range": 8.0
+  },
+  {
+   "pos": [
+    3.4,
+    11.28,
+    4.31
+   ],
+   "kind": "hanging",
+   "color": [
+    1.0,
+    0.66,
+    0.36
+   ],
+   "intensity": 5.0,
+   "range": 8.0
+  },
+  {
+   "pos": [
+    6.8,
+    11.28,
+    4.31
+   ],
+   "kind": "hanging",
+   "color": [
+    1.0,
+    0.66,
+    0.36
+   ],
+   "intensity": 5.0,
+   "range": 8.0
+  },
+  {
+   "pos": [
+    -1.75,
+    -14.05,
+    3.85
+   ],
+   "kind": "hanging",
+   "color": [
+    1.0,
+    0.66,
+    0.36
+   ],
+   "intensity": 5.0,
+   "range": 8.0
+  },
+  {
+   "pos": [
+    1.75,
+    -14.05,
+    3.85
+   ],
+   "kind": "hanging",
+   "color": [
+    1.0,
+    0.66,
+    0.36
+   ],
+   "intensity": 5.0,
+   "range": 8.0
+  },
+  {
+   "pos": [
+    -0.95,
+    16.3,
+    2.32
+   ],
+   "kind": "candle",
+   "color": [
+    1.0,
+    0.6,
+    0.28
+   ],
+   "intensity": 2.0,
+   "range": 5.0
+  },
+  {
+   "pos": [
+    0.95,
+    16.3,
+    2.32
+   ],
+   "kind": "candle",
+   "color": [
+    1.0,
+    0.6,
+    0.28
+   ],
+   "intensity": 2.0,
+   "range": 5.0
+  }
+ ],
+ "fires": [
+  [
+   -4.5,
+   6.5,
+   1.16
+  ],
+  [
+   4.5,
+   6.5,
+   1.16
+  ]
+ ],
+ "smoke": [
+  [
+   0.0,
+   -2.0,
+   1.62
+  ]
+ ],
+ "lanterns": [
+  [
+   -6.8,
+   11.28,
+   4.31
+  ],
+  [
+   -3.4,
+   11.28,
+   4.31
+  ],
+  [
+   3.4,
+   11.28,
+   4.31
+  ],
+  [
+   6.8,
+   11.28,
+   4.31
+  ],
+  [
+   -1.75,
+   -14.05,
+   3.85
+  ],
+  [
+   1.75,
+   -14.05,
+   3.85
+  ]
+ ],
+ "banners": [
+  [
+   -5.7,
+   7.0,
+   6.33
+  ],
+  [
+   5.7,
+   7.0,
+   6.33
+  ]
+ ],
+ "ribbons": [
+  [
+   -6.878,
+   -3.086,
+   7.031
+  ],
+  [
+   -6.867,
+   -2.819,
+   7.206
+  ],
+  [
+   -7.167,
+   -3.139,
+   5.992
+  ],
+  [
+   -7.074,
+   -4.734,
+   7.034
+  ],
+  [
+   -7.453,
+   -3.727,
+   5.811
+  ],
+  [
+   -7.196,
+   -5.834,
+   6.443
+  ],
+  [
+   -6.747,
+   -5.399,
+   5.334
+  ],
+  [
+   -6.957,
+   -4.612,
+   6.765
+  ],
+  [
+   -7.114,
+   -4.846,
+   6.762
+  ],
+  [
+   -6.721,
+   -5.045,
+   5.527
+  ],
+  [
+   -6.888,
+   -4.812,
+   3.808
+  ],
+  [
+   -6.282,
+   -4.435,
+   6.953
+  ],
+  [
+   -6.596,
+   -3.974,
+   7.012
+  ],
+  [
+   -6.826,
+   -4.91,
+   5.999
+  ],
+  [
+   -7.097,
+   -5.654,
+   7.26
+  ],
+  [
+   -7.074,
+   -5.915,
+   6.22
+  ],
+  [
+   -7.297,
+   -4.961,
+   3.941
+  ]
+ ],
+ "props": {},
+ "colliders": {
+  "boxes": [
+   [
+    -11.6,
+    -15.6,
+    -10.72,
+    9.9
+   ],
+   [
+    10.72,
+    -15.6,
+    11.6,
+    -5.3
+   ],
+   [
+    10.72,
+    -1.7,
+    11.6,
+    9.9
+   ],
+   [
+    10.0,
+    -6.0,
+    11.6,
+    -1.0
+   ],
+   [
+    -11.6,
+    -15.6,
+    11.6,
+    -14.62
+   ],
+   [
+    -10.6,
+    9.62,
+    -3.14,
+    10.02
+   ],
+   [
+    3.14,
+    9.62,
+    10.6,
+    10.02
+   ],
+   [
+    -3.14,
+    7.25,
+    -2.8,
+    9.9
+   ],
+   [
+    2.8,
+    7.25,
+    3.14,
+    9.9
+   ],
+   [
+    -10.6,
+    9.62,
+    -10.08,
+    20.8
+   ],
+   [
+    10.08,
+    9.62,
+    10.6,
+    20.8
+   ],
+   [
+    -8.75,
+    13.82,
+    8.75,
+    14.25
+   ],
+   [
+    -8.75,
+    13.82,
+    -8.25,
+    19.3
+   ],
+   [
+    8.25,
+    13.82,
+    8.75,
+    19.3
+   ],
+   [
+    -10.6,
+    20.3,
+    10.6,
+    20.8
+   ],
+   [
+    -1.15,
+    -3.15,
+    1.15,
+    -0.85
+   ],
+   [
+    -8.25,
+    -12.25,
+    -6.95,
+    -10.95
+   ],
+   [
+    6.95,
+    -12.25,
+    8.25,
+    -10.95
+   ],
+   [
+    8.0,
+    -8.65,
+    8.8,
+    -7.15
+   ],
+   [
+    -10.1,
+    5.2,
+    -9.3,
+    7.0
+   ],
+   [
+    -9.85,
+    4.2,
+    -8.75,
+    5.0
+   ],
+   [
+    9.1,
+    8.3,
+    9.9,
+    9.1
+   ],
+   [
+    8.75,
+    7.4,
+    9.85,
+    8.1
+   ],
+   [
+    9.5,
+    0.7,
+    10.3,
+    2.5
+   ],
+   [
+    -8.5,
+    5.7,
+    -6.3,
+    7.1
+   ]
+  ],
+  "circles": [
+   [
+    -8.5,
+    12.0,
+    0.34
+   ],
+   [
+    -5.1,
+    12.0,
+    0.34
+   ],
+   [
+    -1.7,
+    12.0,
+    0.34
+   ],
+   [
+    1.7,
+    12.0,
+    0.34
+   ],
+   [
+    5.1,
+    12.0,
+    0.34
+   ],
+   [
+    8.5,
+    12.0,
+    0.34
+   ],
+   [
+    -3.5,
+    -9.0,
+    0.46
+   ],
+   [
+    3.5,
+    -9.0,
+    0.46
+   ],
+   [
+    -3.5,
+    3.0,
+    0.46
+   ],
+   [
+    3.5,
+    3.0,
+    0.46
+   ],
+   [
+    -8.9,
+    3.6,
+    0.46
+   ],
+   [
+    8.3,
+    -2.4,
+    0.75
+   ],
+   [
+    -4.5,
+    6.5,
+    0.5
+   ],
+   [
+    4.5,
+    6.5,
+    0.5
+   ],
+   [
+    -7.4,
+    -4.6,
+    0.62
+   ],
+   [
+    -8.7,
+    -1.4,
+    0.14
+   ],
+   [
+    -8.0,
+    -0.6,
+    0.14
+   ],
+   [
+    -9.1,
+    -0.2,
+    0.14
+   ],
+   [
+    -7.3,
+    -1.9,
+    0.14
+   ],
+   [
+    -8.4,
+    0.9,
+    0.14
+   ],
+   [
+    -6.6,
+    -0.9,
+    0.14
+   ],
+   [
+    -9.3,
+    -2.4,
+    0.14
+   ],
+   [
+    8.9,
+    -5.6,
+    0.14
+   ],
+   [
+    9.3,
+    -6.5,
+    0.14
+   ],
+   [
+    -9.3,
+    8.4,
+    0.62
+   ],
+   [
+    -5.7,
+    7.0,
+    0.36
+   ],
+   [
+    5.7,
+    7.0,
+    0.36
+   ]
+  ]
+ },
+ "height": {
+  "platform": {
+   "x0": -10.4,
+   "x1": 10.4,
+   "y0": 9.6,
+   "y1": 20.6,
+   "z": 0.9
+  },
+  "stairs": {
+   "x0": -2.8,
+   "x1": 2.8,
+   "y0": 7.699999999999999,
+   "y1": 9.6,
+   "n": 5,
+   "tread": 0.38,
+   "z": 0.9
+  }
+ },
+ "spawn": {
+  "player": [
+   0.0,
+   -8.2,
+   0.0
+  ],
+  "playerYaw": 0.0,
+  "boss": [
+   0.0,
+   5.6,
+   0.0
+  ],
+  "bossYaw": 180.0,
+  "triggerY": -3.0
+ },
+ "moon": {
+  "to": [
+   -0.45,
+   0.75,
+   0.62
+  ],
+  "color": [
+   0.56,
+   0.69,
+   1.0
+  ],
+  "intensity": 0.55
+ },
+ "sky": {
+  "color": [
+   0.02,
+   0.03,
+   0.052
+  ],
+  "strength": 1.0
+ },
+ "cameras": {
+  "gate": {
+   "pos": [
+    0.0,
+    -13.4,
+    1.72
+   ],
+   "target": [
+    0.0,
+    4.0,
+    2.7
+   ],
+   "fov": 52
+  },
+  "hero": {
+   "pos": [
+    1.5,
+    -10.3,
+    1.5
+   ],
+   "target": [
+    0.0,
+    -12.4,
+    1.15
+   ],
+   "fov": 40
+  },
+  "lantern": {
+   "pos": [
+    2.6,
+    -5.2,
+    1.5
+   ],
+   "target": [
+    -0.4,
+    -1.6,
+    1.0
+   ],
+   "fov": 45
+  },
+  "hall": {
+   "pos": [
+    2.4,
+    0.6,
+    1.5
+   ],
+   "target": [
+    -0.3,
+    13.0,
+    3.2
+   ],
+   "fov": 50
+  },
+  "corner": {
+   "pos": [
+    -9.2,
+    7.9,
+    1.75
+   ],
+   "target": [
+    6.5,
+    -10.5,
+    1.4
+   ],
+   "fov": 55
+  }
+ },
+ "materials": {
+  "stone_slab": {
+   "albedo": [
+    0.23,
+    0.24,
+    0.25
+   ],
+   "rough": 0.75,
+   "metal": 0.0,
+   "emissive": null,
+   "emissiveStrength": 0.0,
+   "double": false,
+   "uvscale": 0.45,
+   "bake": true
+  },
+  "stone_block": {
+   "albedo": [
+    0.3,
+    0.3,
+    0.29
+   ],
+   "rough": 0.8,
+   "metal": 0.0,
+   "emissive": null,
+   "emissiveStrength": 0.0,
+   "double": false,
+   "uvscale": 0.5,
+   "bake": true
+  },
+  "stone_carved": {
+   "albedo": [
+    0.33,
+    0.33,
+    0.31
+   ],
+   "rough": 0.7,
+   "metal": 0.0,
+   "emissive": null,
+   "emissiveStrength": 0.0,
+   "double": false,
+   "uvscale": 0.9,
+   "bake": true
+  },
+  "plaster": {
+   "albedo": [
+    0.55,
+    0.52,
+    0.47
+   ],
+   "rough": 0.9,
+   "metal": 0.0,
+   "emissive": null,
+   "emissiveStrength": 0.0,
+   "double": false,
+   "uvscale": 0.33,
+   "bake": true
+  },
+  "brick": {
+   "albedo": [
+    0.33,
+    0.25,
+    0.21
+   ],
+   "rough": 0.85,
+   "metal": 0.0,
+   "emissive": null,
+   "emissiveStrength": 0.0,
+   "double": false,
+   "uvscale": 0.8,
+   "bake": true
+  },
+  "wood_red": {
+   "albedo": [
+    0.23,
+    0.08,
+    0.06
+   ],
+   "rough": 0.55,
+   "metal": 0.0,
+   "emissive": null,
+   "emissiveStrength": 0.0,
+   "double": false,
+   "uvscale": 0.7,
+   "bake": true
+  },
+  "wood_raw": {
+   "albedo": [
+    0.2,
+    0.15,
+    0.11
+   ],
+   "rough": 0.8,
+   "metal": 0.0,
+   "emissive": null,
+   "emissiveStrength": 0.0,
+   "double": false,
+   "uvscale": 0.8,
+   "bake": true
+  },
+  "wood_under": {
+   "albedo": [
+    0.13,
+    0.1,
+    0.08
+   ],
+   "rough": 0.85,
+   "metal": 0.0,
+   "emissive": null,
+   "emissiveStrength": 0.0,
+   "double": false,
+   "uvscale": 0.6,
+   "bake": true
+  },
+  "roof_tile": {
+   "albedo": [
+    0.14,
+    0.15,
+    0.16
+   ],
+   "rough": 0.7,
+   "metal": 0.0,
+   "emissive": null,
+   "emissiveStrength": 0.0,
+   "double": false,
+   "uvscale": 0.9,
+   "bake": true
+  },
+  "roof_base": {
+   "albedo": [
+    0.08,
+    0.08,
+    0.085
+   ],
+   "rough": 0.9,
+   "metal": 0.0,
+   "emissive": null,
+   "emissiveStrength": 0.0,
+   "double": false,
+   "uvscale": 0.9,
+   "bake": true
+  },
+  "lattice": {
+   "albedo": [
+    0.25,
+    0.17,
+    0.1
+   ],
+   "rough": 0.8,
+   "metal": 0.0,
+   "emissive": [
+    1.0,
+    0.55,
+    0.22
+   ],
+   "emissiveStrength": 1.0,
+   "double": true,
+   "uvscale": 1.0,
+   "bake": true
+  },
+  "bronze": {
+   "albedo": [
+    0.2,
+    0.24,
+    0.2
+   ],
+   "rough": 0.5,
+   "metal": 1.0,
+   "emissive": null,
+   "emissiveStrength": 0.0,
+   "double": false,
+   "uvscale": 1.2,
+   "bake": true
+  },
+  "iron": {
+   "albedo": [
+    0.1,
+    0.09,
+    0.08
+   ],
+   "rough": 0.6,
+   "metal": 1.0,
+   "emissive": null,
+   "emissiveStrength": 0.0,
+   "double": false,
+   "uvscale": 1.5,
+   "bake": true
+  },
+  "bark": {
+   "albedo": [
+    0.12,
+    0.1,
+    0.08
+   ],
+   "rough": 0.9,
+   "metal": 0.0,
+   "emissive": null,
+   "emissiveStrength": 0.0,
+   "double": false,
+   "uvscale": 0.8,
+   "bake": true
+  },
+  "cloth_banner": {
+   "albedo": [
+    0.35,
+    0.05,
+    0.04
+   ],
+   "rough": 0.8,
+   "metal": 0.0,
+   "emissive": null,
+   "emissiveStrength": 0.0,
+   "double": true,
+   "uvscale": 1.0,
+   "bake": true
+  },
+  "cloth_red": {
+   "albedo": [
+    0.5,
+    0.04,
+    0.03
+   ],
+   "rough": 0.8,
+   "metal": 0.0,
+   "emissive": null,
+   "emissiveStrength": 0.0,
+   "double": true,
+   "uvscale": 1.0,
+   "bake": true
+  },
+  "paper_lantern": {
+   "albedo": [
+    0.8,
+    0.75,
+    0.65
+   ],
+   "rough": 0.8,
+   "metal": 0.0,
+   "emissive": [
+    1.0,
+    0.62,
+    0.3
+   ],
+   "emissiveStrength": 3.0,
+   "double": false,
+   "uvscale": 1.0,
+   "bake": true
+  },
+  "dirt": {
+   "albedo": [
+    0.1,
+    0.085,
+    0.07
+   ],
+   "rough": 0.95,
+   "metal": 0.0,
+   "emissive": null,
+   "emissiveStrength": 0.0,
+   "double": false,
+   "uvscale": 0.4,
+   "bake": true
+  },
+  "charcoal": {
+   "albedo": [
+    0.03,
+    0.03,
+    0.03
+   ],
+   "rough": 0.9,
+   "metal": 0.0,
+   "emissive": null,
+   "emissiveStrength": 0.0,
+   "double": false,
+   "uvscale": 1.5,
+   "bake": true
+  },
+  "ash": {
+   "albedo": [
+    0.4,
+    0.39,
+    0.37
+   ],
+   "rough": 1.0,
+   "metal": 0.0,
+   "emissive": null,
+   "emissiveStrength": 0.0,
+   "double": false,
+   "uvscale": 1.5,
+   "bake": true
+  },
+  "plaque": {
+   "albedo": [
+    0.05,
+    0.06,
+    0.08
+   ],
+   "rough": 0.6,
+   "metal": 0.0,
+   "emissive": null,
+   "emissiveStrength": 0.0,
+   "double": false,
+   "uvscale": 1.0,
+   "bake": true
+  },
+  "stele_face": {
+   "albedo": [
+    0.3,
+    0.3,
+    0.29
+   ],
+   "rough": 0.7,
+   "metal": 0.0,
+   "emissive": null,
+   "emissiveStrength": 0.0,
+   "double": false,
+   "uvscale": 1.0,
+   "bake": true
+  },
+  "glow": {
+   "albedo": [
+    0,
+    0,
+    0
+   ],
+   "rough": 0.8,
+   "metal": 0.0,
+   "emissive": [
+    1.0,
+    0.5,
+    0.2
+   ],
+   "emissiveStrength": 8.0,
+   "double": false,
+   "uvscale": 1.0,
+   "bake": true
+  },
+  "interior_glow": {
+   "albedo": [
+    0,
+    0,
+    0
+   ],
+   "rough": 0.8,
+   "metal": 0.0,
+   "emissive": [
+    1.0,
+    0.55,
+    0.25
+   ],
+   "emissiveStrength": 5.0,
+   "double": false,
+   "uvscale": 1.0,
+   "bake": true
+  },
+  "ceramic": {
+   "albedo": [
+    0.12,
+    0.16,
+    0.15
+   ],
+   "rough": 0.3,
+   "metal": 0.0,
+   "emissive": null,
+   "emissiveStrength": 0.0,
+   "double": false,
+   "uvscale": 1.0,
+   "bake": true
+  },
+  "water": {
+   "albedo": [
+    0.02,
+    0.03,
+    0.035
+   ],
+   "rough": 0.05,
+   "metal": 0.0,
+   "emissive": null,
+   "emissiveStrength": 0.0,
+   "double": false,
+   "uvscale": 1.0,
+   "bake": true
+  },
+  "ground_far": {
+   "albedo": [
+    0.07,
+    0.075,
+    0.06
+   ],
+   "rough": 1.0,
+   "metal": 0.0,
+   "emissive": null,
+   "emissiveStrength": 0.0,
+   "double": false,
+   "uvscale": 0.25,
+   "bake": false
+  }
+ },
+ "lightmap": {
+  "file": "lightmap.png",
+  "scale": 4.0,
+  "res": 4096,
+  "samples": 256
+ }
+}

@@ -1,0 +1,36 @@
+--- scripted mechanic checks
+PASS  weapon switch -> 双刀  (twin)
+PASS  weapon switch -> 重刃  (great)
+PASS  weapon switch -> 长剑  (jian)
+PASS  mouse wheel cycles the weapon  (twin)
+PASS  switch strike (posture x1.5)  (attack posture=6)
+PASS  喝药 (+45 HP, 3 -> 2 charges, gourd in hand)  (hp 40 -> 85, charges 2, gourd true)
+PASS  喝药 with no charges does nothing  (move hp=40)
+PASS  影子武装 refused below the threshold  (sha=20)
+PASS  影子武装 (toggle on, drains 9/s)  (shadow=true sha 100.0 -> 91.0)
+PASS  影子武装 damage x1.35  (dmg=13.5)
+PASS  影袭 (shadow dash cut)  (boss hp 800 -> 719.0, state move, gap 1.11 m)
+PASS  影子武装 gutters out when 杀气 is spent  (shadow=false)
+PASS  弹反 (perfect parry)  (parry counterT=1.10 sha=18.0)
+PASS  反击 (counter after parry)  (attack counter=true dmg=16)
+PASS  格挡 (block: chip damage only)  (block hp=96)
+PASS  破防 (heavy attack breaks a held guard)  (break stagger)
+PASS  unblockable attack goes through guard  (hit)
+PASS  完美闪避 (perfect dodge)  (perfect counterT=1.10)
+PASS  late dodge still evades (i-frames)  (miss hp=100)
+PASS  undodged hit hurts  (hit hp=80)
+PASS  处决 (execution on a staggered boss)  (canExecute=true boss hp 800 -> 650.0)
+PASS  all hero clips compiled  (31 clips)
+--- bot fight (up to 90 s of game time)
+  t= 13.25  fight    parry hp100 | flinch hp727 po94
+  t= 21.38  fight    attack hp82 | roar hp395 po74
+  t= 29.79  fight    attack hp100 | chase hp190 po62
+  t= 36.99  victory  move hp70 | dead hp0 po0
+  events: {"weapon":{"twin":1,"great":1,"jian":1},"atk":{"sweep":2,"smash":1,"spin":1,"leap":2,"grab":1},"shadow":1,"dash":3,"heal":2,"counter":3,"parry":3,"perfect":0,"block":0,"break":0,"hit":4,"kill":0,"stagger":3,"execute":3,"playerDead":0,"bossDead":1,"hitsOnBoss":23,"shadowHits":17,"unblock":["hit"],"fightAt":10.12,"endAt":35.62}
+PASS  bot switched weapons
+PASS  bot lit the shadow armament
+PASS  bot cut through with 影袭
+PASS  bot parried or perfectly dodged
+PASS  bot drank
+PASS  bot landed hits
+PASS  fight reached an ending

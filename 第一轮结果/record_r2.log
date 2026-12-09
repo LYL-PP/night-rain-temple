@@ -1,0 +1,27 @@
+frame 60/2700  19s  title t=2  move hp100 | dormant hp800 po0
+frame 120/2700  28s  title t=4  move hp100 | dormant hp800 po0
+frame 180/2700  42s  roam t=6  move hp100 | dormant hp800 po0
+frame 240/2700  54s  intro t=8  move hp100 | intro hp800 po0
+frame 300/2700  63s  intro t=10  move hp100 | chase hp800 po0
+frame 360/2700  74s  fight t=11.63  attack hp100 | flinch hp774 po49
+frame 420/2700  87s  fight t=13.29  parry hp100 | flinch hp737 po90
+frame 480/2700  99s  fight t=14.71  execute hp100 | stagger hp702 po100
+frame 540/2700  110s  fight t=16.02  attack hp100 | chase hp552 po0
+frame 600/2700  123s  fight t=17.76  switch hp100 | chase hp471 po41
+frame 660/2700  136s  fight t=19.58  move hp82 | attack hp447 po51
+frame 720/2700  151s  fight t=21.46  move hp82 | attack hp413 po67
+frame 780/2700  164s  fight t=22.76  shadowdash hp82 | stagger hp332 po100
+frame 840/2700  178s  fight t=24.06  execute hp82 | flinch hp182 po0
+frame 900/2700  192s  fight t=25.98  attack hp82 | roar hp175 po14
+frame 960/2700  203s  fight t=27.71  hit hp60 | attack hp137 po50
+frame 1020/2700  218s  fight t=29.71  move hp60 | attack hp137 po49
+frame 1080/2700  231s  fight t=31.45  switch hp100 | chase hp56 po84
+frame 1140/2700  244s  fight t=33.14  attack hp78 | stagger hp16 po100
+frame 1200/2700  255s  fight t=34.35  execute hp78 | stagger hp0 po0
+frame 1260/2700  267s  victory t=35.12  execute hp78 | dead hp0 po0
+frame 1320/2700  279s  victory t=36.87  move hp78 | dead hp0 po0
+frame 1380/2700  290s  victory t=38.87  move hp78 | dead hp0 po0
+frame 1440/2700  297s  victory t=40.87  move hp78 | dead hp0 po0
+events: {"weapon":{"twin":1,"great":1,"jian":1},"atk":{"smash":4,"sweep":2,"spin":1},"shadow":1,"dash":3,"heal":1,"counter":3,"parry":3,"perfect":0,"block":0,"break":0,"hit":3,"kill":0,"stagger":3,"execute":3,"playerDead":0,"bossDead":1,"hitsOnBoss":23,"shadowHits":18,"fightAt":10.12,"endAt":34.63}
+wrote D:\minimax复刻影之刃零\第一轮结果\游玩视频.webm  (1469 frames, 49.0 s, 22.5 MB)
+record exit 0

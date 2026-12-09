@@ -1,0 +1,11 @@
+Claude Code doesn't recognize the model "MiniMax-M4", so it assumes a context window of 200k tokens. Update Claude Code, or see https://code.claude.com/docs/en/model-config#correct-the-window-for-a-gateway-or-custom-model-id to set the window.
+[claude-code:unrecognized_model] {"model":"MiniMax-M4","query_source":"sdk"}
+第 3、4 步已完成并写入 `第一轮结果/进度.md`：
+
+- **步骤 3**：`游玩视频.webm` 已生成（22.5 MB，1280×720，30 fps，48.97 s）。新增 `tools/video_sheet.mjs` 抽帧验证，能正常解码，内容为标题 → 走入庭院 → 对决 → 「伏魔」结算，抽帧在 `第一轮结果/视频抽帧/`。
+- **步骤 4**：8 张固定机位截图（gate / hero / lantern / hall / corner / combat / parry / execute）全部在 `第一轮结果/`。
+
+**步骤 5 进行中**：独立评审子 agent 正在只看图片打分（不读源码），结果回来后我会写入 `第一轮结果/评审记录.md`，再按停止条件开始第二轮迭代。
+
+API Error: 500 input new_sensitive, messages[263]'s content[0] image is sensitive, please check your input (1026). This is a server-side issue, usually temporary — try again in a moment. If it persists, check your inference gateway (go-skynet.woa.com).
+HEADLESS_EXIT=1

@@ -1,0 +1,18 @@
+{
+  "name": "yeyu-huangsi",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "夜雨荒寺 — a small dark-wuxia action level (three.js, fully code-generated)",
+  "scripts": {
+    "serve": "node tools/serve.mjs",
+    "shots": "node tools/shots.mjs",
+    "vendor": "node tools/vendor_three.mjs",
+    "textures": "node tools/fetch_assets.mjs",
+    "level": "blender -b --factory-startup -P tools/blender/build_level.py -- --bake --res 2048 --samples 128"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^23.10.0",
+    "three": "0.170.0"
+  }
+}

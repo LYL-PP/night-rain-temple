@@ -1,0 +1,45 @@
+frame 60/2340  20s  title t=2  move hp100 | dormant hp1000 po0
+frame 120/2340  28s  title t=4  move hp100 | dormant hp1000 po0
+frame 180/2340  42s  intro t=6  move hp100 | intro hp1000 po0
+frame 240/2340  51s  intro t=8  move hp100 | pose hp1000 po0
+frame 300/2340  60s  intro t=10  move hp100 | pose hp1000 po0
+frame 360/2340  68s  intro t=12  move hp100 | pose hp1000 po0
+frame 420/2340  76s  intro t=14  move hp100 | pose hp1000 po0
+frame 480/2340  84s  intro t=16  move hp100 | pose hp1000 po0
+frame 540/2340  92s  fight t=18  move hp100 | attack hp1000 po0
+frame 600/2340  102s  fight t=19.21  attack hp100 | attack hp984 po20
+frame 660/2340  112s  fight t=20.92  held hp100 | hold hp947 po33
+frame 720/2340  121s  fight t=22.65  move hp72 | hold hp947 po27
+frame 780/2340  132s  fight t=24.57  stagger hp68 | attack hp947 po21
+frame 840/2340  143s  fight t=26.48  parry hp68 | flinch hp947 po43
+frame 900/2340  153s  fight t=28.17  hit hp80 | attack hp947 po43
+frame 960/2340  163s  fight t=30.17  dodge hp80 | attack hp947 po30
+frame 1020/2340  178s  fight t=32.17  move hp80 | attack hp947 po16
+frame 1080/2340  191s  fight t=33.85  move hp80 | attack hp947 po62
+frame 1140/2340  200s  fight t=35.53  shadowdash hp80 | flinch hp866 po124
+frame 1200/2340  209s  fight t=37.17  attack hp80 | attack hp839 po134
+frame 1260/2340  217s  fight t=38.58  execute hp80 | stagger hp742 po150
+frame 1320/2340  225s  fight t=39.89  execute hp80 | roar hp592 po0
+frame 1380/2340  233s  fight t=41.5  ult hp80 | roar hp410 po22
+frame 1440/2340  242s  fight t=43.11  shadowdash hp80 | roar hp389 po33
+frame 1500/2340  251s  fight t=44.94  stagger hp76 | attack hp376 po36
+frame 1560/2340  260s  fight t=46.87  move hp76 | attack hp360 po43
+frame 1620/2340  269s  fight t=48.87  dodge hp76 | attack hp360 po37
+frame 1680/2340  277s  fight t=50.52  move hp76 | flinch hp350 po64
+frame 1740/2340  286s  fight t=52.52  move hp76 | attack hp350 po59
+frame 1800/2340  296s  fight t=54.2  move hp76 | chase hp350 po102
+frame 1860/2340  305s  fight t=55.52  attack hp76 | stagger hp307 po150
+frame 1920/2340  314s  fight t=56.84  execute hp76 | stagger hp130 po0
+frame 1980/2340  323s  fight t=58.38  attack hp76 | chase hp103 po14
+frame 2040/2340  331s  victory t=60.25  ult hp76 | dead hp0 po40
+frame 2100/2340  340s  victory t=61.73  move hp76 | dead hp0 po40
+frame 2160/2340  351s  victory t=63.73  move hp76 | dead hp0 po28
+frame 2220/2340  359s  victory t=65.73  move hp76 | dead hp0 po14
+events: {"weapon":{"twin":2,"great":2,"jian":1},"atk":{"leap":2,"grab":2,"smash":2,"sweep":3,"thrust":4,"spin":1,"pillars":1,"dive":1},"shadow":2,"dash":3,"heal":1,"counter":3,"parry":6,"perfect":1,"block":0,"break":2,"hit":1,"kill":0,"stagger":2,"execute":2,"playerDead":0,"bossDead":1,"hitsOnBoss":21,"shadowHits":16,"ult":{"great":2},"air":{},"plunge":0,"grab":1,"grabThrow":1,"phase2":1,"wave":0,"dive":1,"distort":35,"fightAt":16.9,"endAt":60.25}
+audio: 293 logged calls over 2250 frames -> 75.00 s @ 44100 Hz, peak 0.709 rms 0.130 hot 0.00%  (9.1 s)
+audio events: step×92 roar×3 bell×1 setMusic×1 windup×16 leap×3 dodge×12 slam×5 perfect×1 swing×19 hit×21 slowOut×17 warn×3 grabStart×1 grabHit×1 grabThrow×1 debris×6 block×2 parry×6 distort×10 gourd×1 heal×1 hurt×1 sheath×5 shadow×3 groundCrack×7 stagger×2 execute×2 stab×2 ultReady×2 rip×2 finisher×3 accent×6 ultCharge×2 duck×2 tick×2 airLeap×2 land×2 ultBurst×2 slowIn×3 phase2×1 fireWhoosh×1 pillarWarn×8 pillarLand×8 airDive×1 victory×1
+wrote D:\minimax复刻影之刃零\第六轮结果\游玩视频_第六轮.webm  (2249 frames, 75.0 s, 35.1 MB)
+ffmpeg mux failed: [out#0/mp4 @ 000002460e7c2380] Error opening output D:\minimax复刻影之刃零\第六轮结果\游玩视频_第六轮.mp4: Permission denied
+Error opening output file D:\minimax复刻影之刃零\第六轮结果\游玩视频_第六轮.mp4.
+Error opening output files: Permission denied
+

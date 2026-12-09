@@ -1,0 +1,11 @@
+.env
+.claude/settings.local.json
+
+# 依赖可由 npm install 恢复
+node_modules/
+
+# 脚本误生成的递归副本（约 30GB，纯重复内容）
+tools/_wt/
+
+# 录制过程的临时视频副本
+.tmp_video/
